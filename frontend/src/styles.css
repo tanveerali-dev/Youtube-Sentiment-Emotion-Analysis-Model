@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@import "@fontsource-variable/bricolage-grotesque";
+@import "@fontsource-variable/figtree";
+
+@theme {
+  --font-display: "Bricolage Grotesque Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Figtree Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-chalk: #f3f4fa;
+  --color-ink: #17193f;
+  --color-ink-soft: #2a2d63;
+  --color-mist: #dcdff1;
+  --color-slate: #565a82;
+  --color-pos: #1fc99a;
+  --color-pos-ink: #0b7d60;
+  --color-neg: #ff5a80;
+  --color-neg-ink: #c9264f;
+  --color-neu: #8f94ff;
+  --color-neu-ink: #4f55d4;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--color-chalk);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums;
+}
+::selection { background: var(--color-neu); color: var(--color-ink); }
+
+:where(a, button, input, textarea, select, [tabindex]):focus-visible {
+  outline: 3px solid var(--color-neu);
+  outline-offset: 3px;
+  border-radius: 0.5rem;
+}
+
+/* One orchestrated moment: dots settle into their groups after an analysis. */
+@keyframes settle {
+  from { transform: translate(var(--dx), var(--dy)) scale(0.2); opacity: 0; }
+  to   { transform: translate(0, 0) scale(1); opacity: 1; }
+}
+.dot { transform-box: fill-box; transform-origin: center; }
+.dot-settle { animation: settle 900ms cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: var(--delay, 0ms); }
+@keyframes breathe { 0%, 100% { opacity: 0.35; transform: scale(0.85); } 50% { opacity: 1; transform: scale(1); } }
+.dot-breathe { animation: breathe 1400ms ease-in-out infinite; animation-delay: var(--delay, 0ms); }
+
+@keyframes bar-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.bar-grow { transform-origin: left center; animation: bar-grow 700ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .dot-settle, .dot-breathe, .bar-grow { animation: none; }
+}
+
+.display { font-family: var(--font-display); letter-spacing: -0.03em; }
+.rule { border-color: var(--color-mist); }
+.on-ink .rule { border-color: rgba(255, 255, 255, 0.14); }
+
+/* Hero headline: the word "feel" runs through the three moods (darker tones keep the text readable). */
+.mood-text {
+  background: linear-gradient(90deg, var(--color-pos-ink), var(--color-neu-ink) 50%, var(--color-neg-ink));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Text labels placed under each 3D mascot by src/lib/mascots.js */
+.mascot-label {
+  position: absolute;
+  transform: translate(-50%, 0);
+  pointer-events: none;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: clamp(11px, 1.6vw, 14px);
+  font-weight: 700;
+  color: var(--color-ink);
+  background: rgb(255 255 255 / 0.9);
+  border: 1px solid rgb(30 33 64 / 0.06);
+  box-shadow: 0 6px 18px rgb(60 70 140 / 0.12);
+}
+.mascot-label i { width: 9px; height: 9px; border-radius: 50%; display: block; }

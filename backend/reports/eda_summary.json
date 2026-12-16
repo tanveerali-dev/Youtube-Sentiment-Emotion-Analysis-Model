@@ -1,0 +1,144 @@
+{
+  "english": {
+    "rows": 15812,
+    "class_distribution": {
+      "Neutral": 6950,
+      "Positive": 4672,
+      "Negative": 4190
+    },
+    "average_words": 13.1,
+    "top_words": [
+      {
+        "word": "qmark",
+        "count": 1947
+      },
+      {
+        "word": "not",
+        "count": 1502
+      },
+      {
+        "word": "just",
+        "count": 1268
+      },
+      {
+        "word": "like",
+        "count": 1171
+      },
+      {
+        "word": "im",
+        "count": 1155
+      },
+      {
+        "word": "dont",
+        "count": 951
+      },
+      {
+        "word": "no",
+        "count": 749
+      },
+      {
+        "word": "thats",
+        "count": 697
+      },
+      {
+        "word": "people",
+        "count": 637
+      },
+      {
+        "word": "good",
+        "count": 570
+      },
+      {
+        "word": "think",
+        "count": 552
+      },
+      {
+        "word": "love",
+        "count": 547
+      },
+      {
+        "word": "know",
+        "count": 539
+      },
+      {
+        "word": "really",
+        "count": 526
+      },
+      {
+        "word": "youre",
+        "count": 445
+      }
+    ]
+  },
+  "roman_urdu": {
+    "rows": 15491,
+    "class_distribution": {
+      "Neutral": 6680,
+      "Positive": 4631,
+      "Negative": 4180
+    },
+    "average_words": 13.6,
+    "top_words": [
+      {
+        "word": "ne",
+        "count": 1659
+      },
+      {
+        "word": "emoji_face_with_tears_of_joy",
+        "count": 1196
+      },
+      {
+        "word": "nahi",
+        "count": 877
+      },
+      {
+        "word": "allah",
+        "count": 831
+      },
+      {
+        "word": "na",
+        "count": 817
+      },
+      {
+        "word": "in",
+        "count": 809
+      },
+      {
+        "word": "me",
+        "count": 797
+      },
+      {
+        "word": "or",
+        "count": 779
+      },
+      {
+        "word": "ha",
+        "count": 764
+      },
+      {
+        "word": "qmark",
+        "count": 762
+      },
+      {
+        "word": "hi",
+        "count": 737
+      },
+      {
+        "word": "he",
+        "count": 689
+      },
+      {
+        "word": "jo",
+        "count": 677
+      },
+      {
+        "word": "bohat",
+        "count": 660
+      },
+      {
+        "word": "hy",
+        "count": 606
+      }
+    ]
+  }
+}

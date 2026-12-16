@@ -1,0 +1,30 @@
+{
+  "english": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Class distribution is imbalanced",
+      "41 duplicate texts will be removed"
+    ],
+    "rows": 20372,
+    "class_distribution": {
+      "Neutral": 8951,
+      "Positive": 6089,
+      "Negative": 5332
+    }
+  },
+  "roman_urdu": {
+    "valid": true,
+    "errors": [],
+    "warnings": [
+      "Class distribution is imbalanced",
+      "493 duplicate texts will be removed"
+    ],
+    "rows": 20157,
+    "class_distribution": {
+      "Neutral": 8855,
+      "Positive": 6019,
+      "Negative": 5283
+    }
+  }
+}
