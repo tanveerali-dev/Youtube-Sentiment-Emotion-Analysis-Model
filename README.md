@@ -1,3 +1,12 @@
+---
+title: SentiMind
+sdk: docker
+app_port: 7860
+---
+
+
+
+
 **Check one comment**
 
 1. Open the **Single comment** tab.
